@@ -7,8 +7,7 @@
 
 # ------ Personal financial data (NEVER commit) ------
 data/
-
-# data_test/ is safe — uses fully anonymized fictional data for demo purposes
+data_test/
 
 # ------ API keys and secrets ------
 .env
