@@ -1,0 +1,52 @@
+# ==============================================================
+# Personal Finance Dashboard — .gitignore
+# ==============================================================
+# CRITICAL: data/ and data_test/ contain personal financial data
+# and must NEVER be committed to the repository.
+# ==============================================================
+
+# ------ Personal financial data (NEVER commit) ------
+data/
+data_test/
+
+# ------ API keys and secrets ------
+.env
+*.env
+.streamlit/secrets.toml
+
+# ------ Python environment ------
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# ------ Streamlit cache ------
+.streamlit/
+
+# ------ PyCharm project files ------
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# ------ OS files ------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ------ Logs and temp files ------
+*.log
+*.tmp
+*.bak
+
+# ------ Category rules (contains your merchant names) ------
+# Uncomment the line below if you want to exclude this too.
+# It's low-sensitivity but does reveal some spending patterns.
+# category_rules.json
